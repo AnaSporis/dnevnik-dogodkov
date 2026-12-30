@@ -38,14 +38,19 @@ Preverite: dodate dogodek z lokacijo, osvežite stran, lokacija ostane.
 
 Tukaj v README (ikona svinčnika) izpolnite tabelo:
 
-| Napaka | Vzrok | Popravek | Kako sem preveril |
-| --- | --- | --- | --- |
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
+| Napaka | Vzrok | Popravek | Kako sem preverila |
+|---|---|---|---|
+| 1 | Napačen izbirnik elementa seznama. | Popravila sem izbirnik v JavaScriptu. | Osvežila sem stran in preverila prikaz seznama. |
+| 2 | Dogodki se niso pravilno shranjevali. | Popravila sem shranjevanje v localStorage. | Dodala sem dogodek, osvežila stran in preverila, ali je ostal. |
+| 3 | Dogodki niso bili razvrščeni po datumu. | Dodala sem razvrščanje po datumu. | Preverila sem vrstni red dogodkov. |
 
-Če ste uporabljali AI, dodajte kratek **dnevnik rabe AI**: datum, orodje, povzetek poziva, kaj ste prevzeli in kako ste preverili.
+### Dnevnik rabe AI
 
+- **Datum:** 30. 12. 2026
+- **Orodje:** ChatGPT (OpenAI).
+- **Povzetek poziva:** Prosila sem za pomoč pri razumevanju navodil, odpravljanju napak v JavaScriptu in dodajanju lokacije dogodkom.
+- **Kaj sem prevzela:** Predloge popravkov kode, razlage napak in pomoč pri pisanju dokumentacije.
+- **Kako sem preverila:** Spremembe sem preverila v brskalniku, preizkusila dodajanje dogodkov, shranjevanje po osvežitvi, razvrščanje in prikaz lokacije.
 ## 5. Oddaja
 
 V Moodle (naloga »Vaja A«) do **23:59 na dan vaje** oddate povezavo do svojega repozitorija (`https://github.com/<vaše-uporabniško-ime>/dnevnik-dogodkov`). Upošteva se tudi prepozna oddaja. Oddana vaja prinese +0,25 k končni oceni.
