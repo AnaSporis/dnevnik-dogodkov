@@ -10,7 +10,7 @@ const obrazec = document.querySelector('#obrazec');
 const poljeNaziv = document.querySelector('#naziv');
 const poljeDatum = document.querySelector('#datum');
 const poljeLokacija = document.querySelector('#lokacija');
-const seznam = document.querySelector('.seznam');
+const seznam = document.querySelector('#seznam');
 const stevec = document.querySelector('#stevec');
 const prazno = document.querySelector('#prazno');
 
